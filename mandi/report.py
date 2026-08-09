@@ -335,6 +335,7 @@ def write_artifacts(result: RunResult, out_dir: Path) -> list[Path]:
             "elapsed_s": result.elapsed_s,
         },
         "position": {
+            "spend_reviewed": result.spend_reviewed,
             "baseline_spend": result.baseline_spend,
             "optimized_spend": result.optimized_spend,
             "total_savings": result.total_savings,

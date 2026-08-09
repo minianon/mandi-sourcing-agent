@@ -5,9 +5,10 @@
     "quotes_found": 9,
     "offers_usable": 8,
     "extraction_coverage_pct": 88.9,
-    "elapsed_s": 0.4
+    "elapsed_s": 0.26
   },
   "position": {
+    "spend_reviewed": 27812380.0,
     "baseline_spend": 24828080.0,
     "optimized_spend": 22365972.0,
     "total_savings": 2462108.0,
@@ -321,7 +322,7 @@
   ],
   "offers": [
     {
-      "offer_id": "NH-Q-2410-ashwagandha:Nutra Herbals India:ING-ASHW-KSM-5",
+      "offer_id": "NH-Q-2607-ashwagandha:Nutra Herbals India:ING-ASHW-KSM-5",
       "vendor": "Nutra Herbals India",
       "sku_id": "ING-ASHW-KSM-5",
       "price_breaks": [
@@ -344,11 +345,11 @@
       "annual_capacity": 12000.0,
       "valid_until_days": 60,
       "confidence": 0.9,
-      "source_doc": "NH-Q-2410-ashwagandha",
+      "source_doc": "NH-Q-2607-ashwagandha",
       "notes": ""
     },
     {
-      "offer_id": "PP-Q-2411-monocarton:Prakash Printers:PKG-MONO-CTN-300",
+      "offer_id": "PP-Q-2608-monocarton:Prakash Printers:PKG-MONO-CTN-300",
       "vendor": "Prakash Printers",
       "sku_id": "PKG-MONO-CTN-300",
       "price_breaks": [
@@ -371,42 +372,11 @@
       "annual_capacity": 24000000.0,
       "valid_until_days": 30,
       "confidence": 0.9,
-      "source_doc": "PP-Q-2411-monocarton",
+      "source_doc": "PP-Q-2608-monocarton",
       "notes": "quoted GST-inclusive; converted to ex-GST for comparison"
     },
     {
-      "offer_id": "SP-Q-2411-caps:Shakti Plastopack:PKG-CAP-DISC-24",
-      "vendor": "Shakti Plastopack",
-      "sku_id": "PKG-CAP-DISC-24",
-      "price_breaks": [
-        {
-          "min_qty": 50000.0,
-          "unit_price": 2.4
-        },
-        {
-          "min_qty": 100000.0,
-          "unit_price": 2.28
-        },
-        {
-          "min_qty": 250000.0,
-          "unit_price": 2.12
-        },
-        {
-          "min_qty": 500000.0,
-          "unit_price": 2.02
-        }
-      ],
-      "freight_per_uom": 0.12,
-      "moq": 50000.0,
-      "lead_time_days": 20,
-      "annual_capacity": 900000.0,
-      "valid_until_days": 30,
-      "confidence": 0.9,
-      "source_doc": "SP-Q-2411-caps",
-      "notes": ""
-    },
-    {
-      "offer_id": "SP-Q-2411-Curio-bottles:Shakti Plastopack:PKG-PET-AMBER-200",
+      "offer_id": "SP-Q-2607-Curio-bottles:Shakti Plastopack:PKG-PET-AMBER-200",
       "vendor": "Shakti Plastopack",
       "sku_id": "PKG-PET-AMBER-200",
       "price_breaks": [
@@ -433,11 +403,42 @@
       "annual_capacity": 1440000.0,
       "valid_until_days": 30,
       "confidence": 0.9,
-      "source_doc": "SP-Q-2411-Curio-bottles",
+      "source_doc": "SP-Q-2607-Curio-bottles",
       "notes": ""
     },
     {
-      "offer_id": "VP-Q-2411-Aurea-bottles:Vardhman Polymers:PKG-PET-AMBER-200",
+      "offer_id": "SP-Q-2608-caps:Shakti Plastopack:PKG-CAP-DISC-24",
+      "vendor": "Shakti Plastopack",
+      "sku_id": "PKG-CAP-DISC-24",
+      "price_breaks": [
+        {
+          "min_qty": 50000.0,
+          "unit_price": 2.4
+        },
+        {
+          "min_qty": 100000.0,
+          "unit_price": 2.28
+        },
+        {
+          "min_qty": 250000.0,
+          "unit_price": 2.12
+        },
+        {
+          "min_qty": 500000.0,
+          "unit_price": 2.02
+        }
+      ],
+      "freight_per_uom": 0.12,
+      "moq": 50000.0,
+      "lead_time_days": 20,
+      "annual_capacity": 900000.0,
+      "valid_until_days": 30,
+      "confidence": 0.9,
+      "source_doc": "SP-Q-2608-caps",
+      "notes": ""
+    },
+    {
+      "offer_id": "VP-Q-2607-Aurea-bottles:Vardhman Polymers:PKG-PET-AMBER-200",
       "vendor": "Vardhman Polymers",
       "sku_id": "PKG-PET-AMBER-200",
       "price_breaks": [
@@ -464,11 +465,11 @@
       "annual_capacity": 900000.0,
       "valid_until_days": 45,
       "confidence": 0.9,
-      "source_doc": "VP-Q-2411-Aurea-bottles",
+      "source_doc": "VP-Q-2607-Aurea-bottles",
       "notes": "priced per 1000 pcs; converted to per piece"
     },
     {
-      "offer_id": "ZF-Q-2411-niacinamide:Zenith Fine Chem:ING-NIAC-99",
+      "offer_id": "ZF-Q-2608-niacinamide:Zenith Fine Chem:ING-NIAC-99",
       "vendor": "Zenith Fine Chem",
       "sku_id": "ING-NIAC-99",
       "price_breaks": [
@@ -491,7 +492,7 @@
       "annual_capacity": 9000.0,
       "valid_until_days": 30,
       "confidence": 0.9,
-      "source_doc": "ZF-Q-2411-niacinamide",
+      "source_doc": "ZF-Q-2608-niacinamide",
       "notes": ""
     },
     {

@@ -88,15 +88,15 @@ def render_quote_pdf(path: Path, header: dict, lines: list[str]) -> None:
 def write_pdfs() -> None:
     # 1. Vardhman — amber PET bottles. Priced PER 1000 PIECES.
     render_quote_pdf(
-        RAW / "quotes" / "VP-Q-2411-Aurea-bottles.pdf",
+        RAW / "quotes" / "VP-Q-2607-Aurea-bottles.pdf",
         {
             "vendor": "Vardhman Polymers Pvt Ltd",
             "address": [
                 "Plot 41/B, Kadaiya Industrial Estate, Nani Daman 396210",
                 "GSTIN: 25AABCV1234K1ZQ   |   sales@vardhmanpoly.example",
             ],
-            "ref": "VP/QT/2411/0087",
-            "date": "04-11-2026",
+            "ref": "VP/QT/2607/0087",
+            "date": "30-07-2026",
             "to": "Aurea Personal Care Pvt Ltd, Bengaluru",
         },
         [
@@ -124,7 +124,7 @@ def write_pdfs() -> None:
 
     # 2. Shakti — same bottle, priced per piece.
     render_quote_pdf(
-        RAW / "quotes" / "SP-Q-2411-Curio-bottles.pdf",
+        RAW / "quotes" / "SP-Q-2607-Curio-bottles.pdf",
         {
             "vendor": "Shakti Plastopack LLP",
             "address": [
@@ -132,7 +132,7 @@ def write_pdfs() -> None:
                 "GSTIN: 24AAKFS8899P1Z8   |   quotes@shaktiplasto.example",
             ],
             "ref": "SPL/2026-27/QT/311",
-            "date": "07-11-2026",
+            "date": "31-07-2026",
             "to": "Curio Haircare Pvt Ltd, Mumbai",
         },
         [
@@ -156,7 +156,7 @@ def write_pdfs() -> None:
 
     # 3. Shakti — disc-top caps.
     render_quote_pdf(
-        RAW / "quotes" / "SP-Q-2411-caps.pdf",
+        RAW / "quotes" / "SP-Q-2608-caps.pdf",
         {
             "vendor": "Shakti Plastopack LLP",
             "address": [
@@ -164,7 +164,7 @@ def write_pdfs() -> None:
                 "GSTIN: 24AAKFS8899P1Z8",
             ],
             "ref": "SPL/2026-27/QT/318",
-            "date": "08-11-2026",
+            "date": "03-08-2026",
             "to": "Curio Haircare Pvt Ltd, Mumbai",
         },
         [
@@ -188,7 +188,7 @@ def write_pdfs() -> None:
 
     # 4. Nutra Herbals — ashwagandha extract.
     render_quote_pdf(
-        RAW / "quotes" / "NH-Q-2410-ashwagandha.pdf",
+        RAW / "quotes" / "NH-Q-2607-ashwagandha.pdf",
         {
             "vendor": "Nutra Herbals India Pvt Ltd",
             "address": [
@@ -196,7 +196,7 @@ def write_pdfs() -> None:
                 "GSTIN: 23AACCN4455L1ZP   |   exports@nutraherbals.example",
             ],
             "ref": "NHI/QTN/2026/1142",
-            "date": "29-10-2026",
+            "date": "27-07-2026",
             "to": "Bramha Ayurveda Pvt Ltd, Jaipur",
         },
         [
@@ -222,7 +222,7 @@ def write_pdfs() -> None:
 
     # 5. Prakash Printers — monocartons. GST-INCLUSIVE pricing.
     render_quote_pdf(
-        RAW / "quotes" / "PP-Q-2411-monocarton.pdf",
+        RAW / "quotes" / "PP-Q-2608-monocarton.pdf",
         {
             "vendor": "Prakash Printers & Packaging",
             "address": [
@@ -230,7 +230,7 @@ def write_pdfs() -> None:
                 "GSTIN: 33AAFFP2211M1ZR   |   prakashppkg@example.in",
             ],
             "ref": "PPP/QT/26-27/0455",
-            "date": "11-11-2026",
+            "date": "05-08-2026",
             "to": "Bramha Ayurveda Pvt Ltd, Jaipur",
         },
         [
@@ -257,7 +257,7 @@ def write_pdfs() -> None:
 
     # 6. Zenith Fine Chem — niacinamide. MOQ trap lives here.
     render_quote_pdf(
-        RAW / "quotes" / "ZF-Q-2411-niacinamide.pdf",
+        RAW / "quotes" / "ZF-Q-2608-niacinamide.pdf",
         {
             "vendor": "Zenith Fine Chem Pvt Ltd",
             "address": [
@@ -265,7 +265,7 @@ def write_pdfs() -> None:
                 "GSTIN: 24AADCZ7788N1ZK   |   sales@zenithfinechem.example",
             ],
             "ref": "ZFC/QT/2026/0921",
-            "date": "10-11-2026",
+            "date": "04-08-2026",
             "to": "Halo Cosmetics Pvt Ltd, Gurugram",
         },
         [
@@ -294,34 +294,34 @@ def write_chats() -> None:
 
     # Sanjeevani — ashwagandha. Quantities in MT, prices per kg.
     (chats / "whatsapp_sanjeevani_ashwagandha.txt").write_text(
-        """[06/11/2026, 10:14:22] Rohit Mehra (Dhara): Good morning Sanjeevani ji. Need your best
-[06/11/2026, 10:14:39] Rohit Mehra (Dhara): Ashwagandha root ext 5% withanolides, HPLC
-[06/11/2026, 10:31:05] Sanjeevani Botanicals: Good morning sir. Sending rates
-[06/11/2026, 10:33:47] Sanjeevani Botanicals: Ashwagandha Root Extract 5% withanolides (HPLC), maltodextrin carrier
-[06/11/2026, 10:33:52] Sanjeevani Botanicals: Rates ex-works Neemuch, GST extra:
-[06/11/2026, 10:34:10] Sanjeevani Botanicals: 1 MT and above - Rs 2380 per kg
-[06/11/2026, 10:34:18] Sanjeevani Botanicals: 3 MT and above - Rs 2260 per kg
-[06/11/2026, 10:34:29] Sanjeevani Botanicals: 6 MT and above - Rs 2095 per kg
-[06/11/2026, 10:35:02] Sanjeevani Botanicals: MOQ 1 MT. Delivery 21 days. Payment 30 days.
-[06/11/2026, 10:36:44] Rohit Mehra (Dhara): Validity?
-[06/11/2026, 10:37:12] Sanjeevani Botanicals: 45 days sir
-[06/11/2026, 10:38:30] Rohit Mehra (Dhara): And your monthly capacity on this grade?
-[06/11/2026, 10:41:55] Sanjeevani Botanicals: Currently 400 kg per month sir. Expansion line
-[06/11/2026, 10:42:01] Sanjeevani Botanicals: commissioning next FY, then we can go to 900
+        """[30/07/2026, 10:14:22] Rohit Mehra (Dhara): Good morning Sanjeevani ji. Need your best
+[30/07/2026, 10:14:39] Rohit Mehra (Dhara): Ashwagandha root ext 5% withanolides, HPLC
+[30/07/2026, 10:31:05] Sanjeevani Botanicals: Good morning sir. Sending rates
+[30/07/2026, 10:33:47] Sanjeevani Botanicals: Ashwagandha Root Extract 5% withanolides (HPLC), maltodextrin carrier
+[30/07/2026, 10:33:52] Sanjeevani Botanicals: Rates ex-works Neemuch, GST extra:
+[30/07/2026, 10:34:10] Sanjeevani Botanicals: 1 MT and above - Rs 2380 per kg
+[30/07/2026, 10:34:18] Sanjeevani Botanicals: 3 MT and above - Rs 2260 per kg
+[30/07/2026, 10:34:29] Sanjeevani Botanicals: 6 MT and above - Rs 2095 per kg
+[30/07/2026, 10:35:02] Sanjeevani Botanicals: MOQ 1 MT. Delivery 21 days. Payment 30 days.
+[30/07/2026, 10:36:44] Rohit Mehra (Dhara): Validity?
+[30/07/2026, 10:37:12] Sanjeevani Botanicals: 45 days sir
+[30/07/2026, 10:38:30] Rohit Mehra (Dhara): And your monthly capacity on this grade?
+[30/07/2026, 10:41:55] Sanjeevani Botanicals: Currently 400 kg per month sir. Expansion line
+[30/07/2026, 10:42:01] Sanjeevani Botanicals: commissioning next FY, then we can go to 900
 """,
         encoding="utf-8",
     )
 
     # Vardhman — disc caps. Volumes in lakh.
     (chats / "whatsapp_vardhman_caps.txt").write_text(
-        """[09/11/2026, 16:02:11] Sunil Kadam (Vardhman): Sir as discussed, disc top cap 24-410 white PP
-[09/11/2026, 16:02:40] Sunil Kadam (Vardhman): Rate ex-works Daman, GST extra
-[09/11/2026, 16:03:05] Sunil Kadam (Vardhman): 50k+ = 2.42, 1 lakh+ = 2.35, 3 lakh+ = 2.15, 6 lakh+ = 1.98
-[09/11/2026, 16:03:33] Sunil Kadam (Vardhman): all per piece. MOQ 50000 pcs
-[09/11/2026, 16:04:02] Sunil Kadam (Vardhman): lead time 18 days, payment 30 days
-[09/11/2026, 16:05:19] Sunil Kadam (Vardhman): capacity 1 lakh pcs per month, can stretch to 1.2 lakh
-[09/11/2026, 16:06:40] Priya Nair (Aurea): Validity on this?
-[09/11/2026, 16:07:02] Sunil Kadam (Vardhman): 30 days ma'am
+        """[04/08/2026, 16:02:11] Sunil Kadam (Vardhman): Sir as discussed, disc top cap 24-410 white PP
+[04/08/2026, 16:02:40] Sunil Kadam (Vardhman): Rate ex-works Daman, GST extra
+[04/08/2026, 16:03:05] Sunil Kadam (Vardhman): 50k+ = 2.42, 1 lakh+ = 2.35, 3 lakh+ = 2.15, 6 lakh+ = 1.98
+[04/08/2026, 16:03:33] Sunil Kadam (Vardhman): all per piece. MOQ 50000 pcs
+[04/08/2026, 16:04:02] Sunil Kadam (Vardhman): lead time 18 days, payment 30 days
+[04/08/2026, 16:05:19] Sunil Kadam (Vardhman): capacity 1 lakh pcs per month, can stretch to 1.2 lakh
+[04/08/2026, 16:06:40] Priya Nair (Aurea): Validity on this?
+[04/08/2026, 16:07:02] Sunil Kadam (Vardhman): 30 days ma'am
 """,
         encoding="utf-8",
     )
@@ -329,17 +329,17 @@ def write_chats() -> None:
     # The hard one: a superseded price mid-negotiation.
     # Any parser that grabs "the first number that looks like a price" gets this wrong.
     (chats / "whatsapp_vardhman_bottles_revised.txt").write_text(
-        """[12/11/2026, 11:20:44] Priya Nair (Aurea): Sunil ji, Shakti has come back sharper on the amber 200ml
-[12/11/2026, 11:21:30] Sunil Kadam (Vardhman): Ma'am our quote VP/QT/2411/0087 stands, 9100 per 1000 at 1 lakh
-[12/11/2026, 11:23:10] Priya Nair (Aurea): That is not workable. We are looking at 2.5 lakh+ across brands
-[12/11/2026, 11:41:02] Sunil Kadam (Vardhman): Let me check with factory
-[12/11/2026, 12:55:18] Sunil Kadam (Vardhman): Ma'am I can do 8.95 per pc at 2.5 lakh
-[12/11/2026, 12:58:40] Priya Nair (Aurea): Still above the other offer on landed basis
-[12/11/2026, 14:12:07] Sunil Kadam (Vardhman): Ok ma'am, final from our side
-[12/11/2026, 14:12:31] Sunil Kadam (Vardhman): 8.75 per pc for 2.5 lakh and above, this is our best
-[12/11/2026, 14:12:58] Sunil Kadam (Vardhman): please ignore the 8.95 I sent earlier, that was without the
-[12/11/2026, 14:13:04] Sunil Kadam (Vardhman): masterbatch revision. 8.75 is final. Validity 15 days
-[12/11/2026, 14:20:11] Priya Nair (Aurea): Noted, will revert
+        """[06/08/2026, 11:20:44] Priya Nair (Aurea): Sunil ji, Shakti has come back sharper on the amber 200ml
+[06/08/2026, 11:21:30] Sunil Kadam (Vardhman): Ma'am our quote VP/QT/2607/0087 stands, 9100 per 1000 at 1 lakh
+[06/08/2026, 11:23:10] Priya Nair (Aurea): That is not workable. We are looking at 2.5 lakh+ across brands
+[06/08/2026, 11:41:02] Sunil Kadam (Vardhman): Let me check with factory
+[06/08/2026, 12:55:18] Sunil Kadam (Vardhman): Ma'am I can do 8.95 per pc at 2.5 lakh
+[06/08/2026, 12:58:40] Priya Nair (Aurea): Still above the other offer on landed basis
+[06/08/2026, 14:12:07] Sunil Kadam (Vardhman): Ok ma'am, final from our side
+[06/08/2026, 14:12:31] Sunil Kadam (Vardhman): 8.75 per pc for 2.5 lakh and above, this is our best
+[06/08/2026, 14:12:58] Sunil Kadam (Vardhman): please ignore the 8.95 I sent earlier, that was without the
+[06/08/2026, 14:13:04] Sunil Kadam (Vardhman): masterbatch revision. 8.75 is final. Validity 15 days
+[06/08/2026, 14:20:11] Priya Nair (Aurea): Noted, will revert
 """,
         encoding="utf-8",
     )
@@ -352,12 +352,12 @@ def write_emails() -> None:
     (emails / "sanjeevani_leadtime_revision.txt").write_text(
         """From: exports@sanjeevanibotanicals.example
 To: rohit.mehra@dharawellness.example; sourcing@think9.example
-Date: 14 Nov 2026 09:48
+Date: 07 Aug 2026 09:48
 Subject: Revision in delivery schedule - Ashwagandha 5% - Sanjeevani Botanicals
 
 Dear Rohit ji,
 
-Further to our WhatsApp exchange of 6th November, we need to revise the delivery
+Further to our WhatsApp exchange of 30th July, we need to revise the delivery
 commitment shared for Ashwagandha Root Extract 5% Withanolides.
 
 Owing to a shortfall in root procurement this season in the Neemuch belt and a
@@ -380,14 +380,14 @@ Sanjeevani Botanicals Pvt Ltd, Neemuch
     (emails / "prakash_price_revision_notice.txt").write_text(
         """From: prakashppkg@example.in
 To: sourcing@think9.example
-Date: 11 Nov 2026 18:02
+Date: 05 Aug 2026 18:02
 Subject: Price revision notice - monocartons - effective Q4
 
 Dear Sir/Madam,
 
 Please note that FBB board prices from our mill have moved up sharply over the
 last two quarters. Accordingly our monocarton rates stand revised as per the
-attached quotation PPP/QT/26-27/0455 dated 11-11-2026.
+attached quotation PPP/QT/26-27/0455 dated 05-08-2026.
 
 We are aware this is a material increase over the rates we have been billing you
 at through this year. We have absorbed part of the increase. Kindly note that we
@@ -434,21 +434,21 @@ def write_tabular() -> None:
     history_rows = [
         ("PKG-PET-AMBER-200", "Vardhman Polymers", "2026-02-10", 9.05),
         ("PKG-PET-AMBER-200", "Vardhman Polymers", "2026-05-18", 9.10),
-        ("PKG-PET-AMBER-200", "Vardhman Polymers", "2026-08-22", 9.15),
+        ("PKG-PET-AMBER-200", "Vardhman Polymers", "2026-06-22", 9.15),
         ("PKG-PET-AMBER-200", "Shakti Plastopack", "2026-03-02", 8.55),
         ("PKG-PET-AMBER-200", "Shakti Plastopack", "2026-07-14", 8.40),
         ("PKG-CAP-DISC-24", "Vardhman Polymers", "2026-04-09", 2.38),
-        ("PKG-CAP-DISC-24", "Vardhman Polymers", "2026-09-01", 2.35),
+        ("PKG-CAP-DISC-24", "Vardhman Polymers", "2026-07-01", 2.35),
         ("PKG-CAP-DISC-24", "Shakti Plastopack", "2026-06-11", 2.30),
         ("ING-ASHW-KSM-5", "Nutra Herbals India", "2026-01-20", 2_310.0),
         ("ING-ASHW-KSM-5", "Nutra Herbals India", "2026-06-05", 2_290.0),
         ("ING-ASHW-KSM-5", "Sanjeevani Botanicals", "2026-05-30", 2_355.0),
         ("ING-NIAC-99", "Zenith Fine Chem", "2026-03-15", 1_140.0),
-        ("ING-NIAC-99", "Zenith Fine Chem", "2026-08-08", 1_120.0),
+        ("ING-NIAC-99", "Zenith Fine Chem", "2026-06-08", 1_120.0),
         ("PKG-MONO-CTN-300", "Prakash Printers", "2026-01-11", 4.05),
         ("PKG-MONO-CTN-300", "Prakash Printers", "2026-04-19", 4.10),
-        ("PKG-MONO-CTN-300", "Prakash Printers", "2026-07-27", 4.12),
-        ("PKG-MONO-CTN-300", "Prakash Printers", "2026-09-30", 4.08),
+        ("PKG-MONO-CTN-300", "Prakash Printers", "2026-06-27", 4.12),
+        ("PKG-MONO-CTN-300", "Prakash Printers", "2026-07-15", 4.08),
     ]
     with (RAW / "price_history.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -457,14 +457,14 @@ def write_tabular() -> None:
 
     # What the vendor told us last time, so drift is measurable.
     prior_rows = [
-        ("Vardhman Polymers", "PKG-PET-AMBER-200", 21, "2026-08-22"),
+        ("Vardhman Polymers", "PKG-PET-AMBER-200", 21, "2026-06-22"),
         ("Shakti Plastopack", "PKG-PET-AMBER-200", 25, "2026-07-14"),
-        ("Vardhman Polymers", "PKG-CAP-DISC-24", 18, "2026-09-01"),
+        ("Vardhman Polymers", "PKG-CAP-DISC-24", 18, "2026-07-01"),
         ("Shakti Plastopack", "PKG-CAP-DISC-24", 20, "2026-06-11"),
         ("Nutra Herbals India", "ING-ASHW-KSM-5", 30, "2026-06-05"),
         ("Sanjeevani Botanicals", "ING-ASHW-KSM-5", 21, "2026-05-30"),
-        ("Zenith Fine Chem", "ING-NIAC-99", 35, "2026-08-08"),
-        ("Prakash Printers", "PKG-MONO-CTN-300", 18, "2026-09-30"),
+        ("Zenith Fine Chem", "ING-NIAC-99", 35, "2026-06-08"),
+        ("Prakash Printers", "PKG-MONO-CTN-300", 18, "2026-07-15"),
     ]
     with (RAW / "vendor_history.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

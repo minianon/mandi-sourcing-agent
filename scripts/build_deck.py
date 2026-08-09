@@ -271,20 +271,21 @@ def build(result) -> Presentation:
     s = new_slide(prs)
     kicker(s, "the bottleneck")
     headline(s, "Thirty brands buying independently\nis thirty brands buying badly.")
-    text(s, MARGIN, Inches(2.35), Inches(7.4), Inches(1.6),
-         "Four Think9 brands buy the same 200 ml amber PET bottle. They are quoted "
-         "₹9.10, ₹8.40, ₹9.60 and ₹8.95 — by three vendors, in a PDF priced per "
-         "thousand pieces, a WhatsApp thread written in lakh, and an email.\n\n"
-         "Nobody here is negotiating badly. The information simply never lands in one "
-         "place in a comparable form.",
+    text(s, MARGIN, Inches(2.35), Inches(7.4), Inches(1.7),
+         "Four Think9 brands buy the same 200 ml amber PET bottle from the same two "
+         "vendors — and pay ₹9.10, ₹8.40, ₹9.60 and ₹8.95 for it. The quotes arrive as "
+         "a PDF priced per thousand pieces, a second PDF priced per piece, and a "
+         "WhatsApp thread written in lakh.\n\n"
+         "Nobody is negotiating badly. The information never lands in one place in a "
+         "comparable form.",
          size=14, color=INK_SOFT, line=1.5)
     callout(s, MARGIN + Inches(8.0), Inches(2.35), Inches(3.6),
             "This is not a negotiating failure.\nIt is a normalisation failure — "
             "which is what makes it addressable by software.",
             tone=ACCENT, size=13, h=Inches(1.55))
-    tiles(s, Inches(4.55), [
+    tiles(s, Inches(5.02), [
         ("6,36,000", "bottles a year, across four brands\nthat have never compared notes"),
-        ("3", "different unit conventions used to\nquote one identical component"),
+        ("1000×", "the apparent gap between a per-piece\nand a per-thousand-piece quote"),
         (compact(pet.savings), "recovered on this single line —\n"
                                f"{pet.savings_pct}% of what it costs today"),
     ])
