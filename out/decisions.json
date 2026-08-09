@@ -1,0 +1,556 @@
+{
+  "run": {
+    "extractor": "offline",
+    "documents": 11,
+    "quotes_found": 9,
+    "offers_usable": 8,
+    "extraction_coverage_pct": 88.9,
+    "elapsed_s": 0.4
+  },
+  "position": {
+    "baseline_spend": 24828080.0,
+    "optimized_spend": 22365972.0,
+    "total_savings": 2462108.0,
+    "savings_pct": 9.92,
+    "policy_cost": 534612.0
+  },
+  "policy": {
+    "min_confidence_for_auto": 0.75,
+    "approval_threshold_inr": 500000.0,
+    "max_single_vendor_share": 0.85,
+    "lead_time_drift_days": 7,
+    "price_shock_pct": 0.05,
+    "quote_expiry_warning_days": 30,
+    "min_savings_to_recommend": 25000.0,
+    "near_miss_pct": 0.3
+  },
+  "opportunities": [
+    {
+      "sku_id": "ING-ASHW-KSM-5",
+      "sku_name": "Ashwagandha root extract, 5% withanolides",
+      "uom": "kg",
+      "brands": [
+        "Bramha",
+        "Dhara",
+        "Gully"
+      ],
+      "total_qty": 6900.0,
+      "baseline_spend": 16245600.0,
+      "optimized_spend": 15146880.0,
+      "savings": 1098720.0,
+      "savings_pct": 6.76,
+      "harmonization_savings": 472200.0,
+      "volume_savings": 626520.0,
+      "moq_waste_savings": 0.0,
+      "reference_price": 2286.0,
+      "allocations": [
+        {
+          "vendor": "Nutra Herbals India",
+          "qty": 5865.0,
+          "landed_price": 2158.0,
+          "spend": 12656670.0,
+          "reason": "lowest landed cost at 5,865 kg"
+        },
+        {
+          "vendor": "Sanjeevani Botanicals",
+          "qty": 1035.0,
+          "landed_price": 2406.0,
+          "spend": 2490210.0,
+          "reason": "lowest landed cost at 1,035 kg"
+        }
+      ],
+      "unconstrained_spend": 14890200.0,
+      "unconstrained_savings": 1355400.0,
+      "policy_cost": 256680.0,
+      "binding_constraint": "single-vendor concentration limit",
+      "capacity_limited_vendor": "Sanjeevani Botanicals",
+      "capacity_limited_gap_inr": 255300.0,
+      "capacity_available": 4800.0,
+      "tier_gaps": [],
+      "notes": []
+    },
+    {
+      "sku_id": "PKG-PET-AMBER-200",
+      "sku_name": "Amber PET bottle, 200 ml, 24-410 neck",
+      "uom": "piece",
+      "brands": [
+        "Aurea",
+        "Curio",
+        "Ember",
+        "Flora"
+      ],
+      "total_qty": 636000.0,
+      "baseline_spend": 5848800.0,
+      "optimized_spend": 5153508.0,
+      "savings": 695292.0,
+      "savings_pct": 11.89,
+      "harmonization_savings": 283800.0,
+      "volume_savings": 411492.0,
+      "moq_waste_savings": 0.0,
+      "reference_price": 8.75,
+      "allocations": [
+        {
+          "vendor": "Shakti Plastopack",
+          "qty": 540600.0,
+          "landed_price": 7.8,
+          "spend": 4216680.0,
+          "reason": "lowest landed cost at 540,600 piece"
+        },
+        {
+          "vendor": "Vardhman Polymers",
+          "qty": 95400.0,
+          "landed_price": 9.82,
+          "spend": 936828.0,
+          "reason": "lowest landed cost at 95,400 piece"
+        }
+      ],
+      "unconstrained_spend": 4960800.0,
+      "unconstrained_savings": 888000.0,
+      "policy_cost": 192708.0,
+      "binding_constraint": "single-vendor concentration limit",
+      "capacity_limited_vendor": "",
+      "capacity_limited_gap_inr": 0.0,
+      "capacity_available": 0.0,
+      "tier_gaps": [
+        {
+          "vendor": "Vardhman Polymers",
+          "current_qty": 95400.0,
+          "next_min_qty": 100000.0,
+          "gap_qty": 4600.0,
+          "annual_value": 47700.0,
+          "blocked_by": "single-vendor concentration limit"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "sku_id": "ING-NIAC-99",
+      "sku_name": "Niacinamide USP, 99% assay",
+      "uom": "kg",
+      "brands": [
+        "Aurea",
+        "Halo"
+      ],
+      "total_qty": 600.0,
+      "baseline_spend": 1187000.0,
+      "optimized_spend": 670200.0,
+      "savings": 516800.0,
+      "savings_pct": 43.54,
+      "harmonization_savings": 39600.0,
+      "volume_savings": 0.0,
+      "moq_waste_savings": 477200.0,
+      "reference_price": 1117.0,
+      "allocations": [
+        {
+          "vendor": "Zenith Fine Chem",
+          "qty": 600.0,
+          "landed_price": 1117.0,
+          "spend": 670200.0,
+          "reason": "lowest landed cost at 600 kg"
+        }
+      ],
+      "unconstrained_spend": 670200.0,
+      "unconstrained_savings": 516800.0,
+      "policy_cost": 0.0,
+      "binding_constraint": "",
+      "capacity_limited_vendor": "",
+      "capacity_limited_gap_inr": 0.0,
+      "capacity_available": 0.0,
+      "tier_gaps": [],
+      "notes": [
+        "single approved source for this input — the concentration limit cannot be applied without qualifying an alternate vendor",
+        "400 kg/yr is bought today only to clear minimum order quantities; a single portfolio order removes it"
+      ]
+    },
+    {
+      "sku_id": "PKG-CAP-DISC-24",
+      "sku_name": "Disc-top cap, 24-410, white PP",
+      "uom": "piece",
+      "brands": [
+        "Aurea",
+        "Curio",
+        "Ember",
+        "Flora"
+      ],
+      "total_qty": 636000.0,
+      "baseline_spend": 1546680.0,
+      "optimized_spend": 1395384.0,
+      "savings": 151296.0,
+      "savings_pct": 9.78,
+      "harmonization_savings": 20280.0,
+      "volume_savings": 131016.0,
+      "moq_waste_savings": 0.0,
+      "reference_price": 2.4,
+      "allocations": [
+        {
+          "vendor": "Shakti Plastopack",
+          "qty": 540600.0,
+          "landed_price": 2.14,
+          "spend": 1156884.0,
+          "reason": "lowest landed cost at 540,600 piece"
+        },
+        {
+          "vendor": "Vardhman Polymers",
+          "qty": 95400.0,
+          "landed_price": 2.5,
+          "spend": 238500.0,
+          "reason": "lowest landed cost at 95,400 piece"
+        }
+      ],
+      "unconstrained_spend": 1310160.0,
+      "unconstrained_savings": 236520.0,
+      "policy_cost": 85224.0,
+      "binding_constraint": "single-vendor concentration limit",
+      "capacity_limited_vendor": "",
+      "capacity_limited_gap_inr": 0.0,
+      "capacity_available": 0.0,
+      "tier_gaps": [
+        {
+          "vendor": "Vardhman Polymers",
+          "current_qty": 95400.0,
+          "next_min_qty": 100000.0,
+          "gap_qty": 4600.0,
+          "annual_value": 6678.0,
+          "blocked_by": "single-vendor concentration limit"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "risk_flags": [
+    {
+      "sku_id": "PKG-MONO-CTN-300",
+      "kind": "single_source",
+      "severity": "high",
+      "headline": "Monocarton, 300 GSM FBB, 4-colour offset has exactly one approved supplier — and is exercising it: a price increase landed this cycle",
+      "detail": "Prakash Printers is the only vendor with a live quote. 3 brands (Bramha, Dhara, Gully) depend on it for ₹3,461,500/yr of spend.",
+      "exposure_inr": 3461500.0,
+      "recommended_action": "Qualify a second printer before renegotiating. Without an alternate on the die record there is nothing to negotiate with."
+    },
+    {
+      "sku_id": "ING-ASHW-KSM-5",
+      "kind": "lead_time_drift",
+      "severity": "high",
+      "headline": "Sanjeevani Botanicals lead time on Ashwagandha root extract, 5% withanolides has moved 21 → 45 days",
+      "detail": "Picked up from supplier correspondence, not from a system of record. Covering the additional 24 days on the 1,035 kg/yr allocated to this vendor ties up roughly ₹163,740 of extra working capital in safety stock.",
+      "exposure_inr": 163739.84,
+      "recommended_action": "Re-plan on a rolling schedule and hold the allocation split until the vendor's expansion line is commissioned."
+    },
+    {
+      "sku_id": "ING-NIAC-99",
+      "kind": "single_source",
+      "severity": "medium",
+      "headline": "Niacinamide USP, 99% assay has exactly one approved supplier",
+      "detail": "Zenith Fine Chem is the only vendor with a live quote. 2 brands (Aurea, Halo) depend on it for ₹709,800/yr of spend.",
+      "exposure_inr": 709800.0,
+      "recommended_action": "Qualify a second source for ING-NIAC-99. Until then this line has no negotiating position and no continuity plan."
+    },
+    {
+      "sku_id": "ING-NIAC-99",
+      "kind": "moq_trap",
+      "severity": "medium",
+      "headline": "2 brands individually cannot clear the 500 kg minimum on Niacinamide USP, 99% assay",
+      "detail": "Halo, Aurea each buy up to the minimum and carry the difference — 400 kg/yr, roughly ₹446,800 of stock bought to satisfy a supplier's batch size rather than a consumer.",
+      "exposure_inr": 446800.0,
+      "recommended_action": "Raise one portfolio order against a single MOQ and allocate internally."
+    },
+    {
+      "sku_id": "ING-ASHW-KSM-5",
+      "kind": "capacity_ceiling",
+      "severity": "medium",
+      "headline": "Sanjeevani Botanicals has the best price sheet for Ashwagandha root extract, 5% withanolides and cannot make the volume",
+      "detail": "They quote the lowest landed rate at our 6,900 kg/yr but can produce 4,800 kg/yr. Buying instead from a supplier that can cover the whole line costs ₹255,300/yr more.",
+      "exposure_inr": 255300.0,
+      "recommended_action": "That figure is the annual budget available for funding the vendor's capacity expansion, or for qualifying a third source at their rate."
+    },
+    {
+      "sku_id": "PKG-MONO-CTN-300",
+      "kind": "price_shock",
+      "severity": "medium",
+      "headline": "Prakash Printers has quoted 5.7% above its own trailing price for Monocarton, 300 GSM FBB, 4-colour offset",
+      "detail": "Quoted ₹4.3220/piece at portfolio volume against a trailing median of ₹4.0900. At 800,000 piece/yr that is ₹185,600 of incremental cost.",
+      "exposure_inr": 185600.0,
+      "recommended_action": "Do not consolidate onto this quote. Challenge the increase against the published index for the input cost the vendor is citing."
+    },
+    {
+      "sku_id": "portfolio",
+      "kind": "quote_expiry",
+      "severity": "low",
+      "headline": "₹1,363,388/yr of the recommended savings is priced off quotes that lapse within 30 days",
+      "detail": "Affected: Amber PET bottle, 200 ml, 24-410 neck (30d), Niacinamide USP, 99% assay (30d), Disc-top cap, 24-410, white PP (30d). Once validity runs out each vendor is free to reprice, and the negotiating position built by combining volume goes back to zero.",
+      "exposure_inr": 1363388.0,
+      "recommended_action": "Convert these into rate contracts inside the validity window. The internal allocation split between brands can be settled afterwards."
+    }
+  ],
+  "review_queue": [
+    {
+      "ref": "whatsapp_vardhman_bottles_revised",
+      "kind": "low_confidence_extraction",
+      "reason": "a slab minimum is implausibly small — quantity and price may be transposed; thread contains withdrawn prices; the standing offer is ambiguous",
+      "detail": "Vardhman Polymers — PKG-PET-AMBER-200 — extraction confidence 0.05 is below the 0.75 threshold for automatic use; held out of the optimisation  [source: whatsapp_vardhman_bottles_revised.txt]",
+      "value_at_stake": 0.0
+    },
+    {
+      "ref": "PKG-MONO-CTN-300",
+      "kind": "consolidation_not_recommended",
+      "reason": "consolidating this input at the currently quoted rates would cost more than the contracts already in place",
+      "detail": "Monocarton, 300 GSM FBB, 4-colour offset: today ₹3,461,500/yr across 3 brands; consolidated at the fresh quotes ₹3,601,600/yr (-140,100)",
+      "value_at_stake": 140100.0
+    },
+    {
+      "ref": "ING-ASHW-KSM-5",
+      "kind": "approval_required",
+      "reason": "moves ₹1,098,720/yr, above the ₹500,000 delegation limit",
+      "detail": "Ashwagandha root extract, 5% withanolides: re-allocate 6,900 kg/yr across 3 brands to Nutra Herbals India, Sanjeevani Botanicals",
+      "value_at_stake": 1098720.0
+    },
+    {
+      "ref": "PKG-PET-AMBER-200",
+      "kind": "approval_required",
+      "reason": "moves ₹695,292/yr, above the ₹500,000 delegation limit",
+      "detail": "Amber PET bottle, 200 ml, 24-410 neck: re-allocate 636,000 piece/yr across 4 brands to Shakti Plastopack, Vardhman Polymers",
+      "value_at_stake": 695292.0
+    },
+    {
+      "ref": "ING-NIAC-99",
+      "kind": "approval_required",
+      "reason": "moves ₹516,800/yr, above the ₹500,000 delegation limit",
+      "detail": "Niacinamide USP, 99% assay: re-allocate 600 kg/yr across 2 brands to Zenith Fine Chem",
+      "value_at_stake": 516800.0
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "NH-Q-2410-ashwagandha:Nutra Herbals India:ING-ASHW-KSM-5",
+      "vendor": "Nutra Herbals India",
+      "sku_id": "ING-ASHW-KSM-5",
+      "price_breaks": [
+        {
+          "min_qty": 500.0,
+          "unit_price": 2450.0
+        },
+        {
+          "min_qty": 2000.0,
+          "unit_price": 2290.0
+        },
+        {
+          "min_qty": 5000.0,
+          "unit_price": 2140.0
+        }
+      ],
+      "freight_per_uom": 18.0,
+      "moq": 500.0,
+      "lead_time_days": 30,
+      "annual_capacity": 12000.0,
+      "valid_until_days": 60,
+      "confidence": 0.9,
+      "source_doc": "NH-Q-2410-ashwagandha",
+      "notes": ""
+    },
+    {
+      "offer_id": "PP-Q-2411-monocarton:Prakash Printers:PKG-MONO-CTN-300",
+      "vendor": "Prakash Printers",
+      "sku_id": "PKG-MONO-CTN-300",
+      "price_breaks": [
+        {
+          "min_qty": 100000.0,
+          "unit_price": 4.8729
+        },
+        {
+          "min_qty": 500000.0,
+          "unit_price": 4.322
+        },
+        {
+          "min_qty": 1000000.0,
+          "unit_price": 4.0
+        }
+      ],
+      "freight_per_uom": 0.18,
+      "moq": 100000.0,
+      "lead_time_days": 18,
+      "annual_capacity": 24000000.0,
+      "valid_until_days": 30,
+      "confidence": 0.9,
+      "source_doc": "PP-Q-2411-monocarton",
+      "notes": "quoted GST-inclusive; converted to ex-GST for comparison"
+    },
+    {
+      "offer_id": "SP-Q-2411-caps:Shakti Plastopack:PKG-CAP-DISC-24",
+      "vendor": "Shakti Plastopack",
+      "sku_id": "PKG-CAP-DISC-24",
+      "price_breaks": [
+        {
+          "min_qty": 50000.0,
+          "unit_price": 2.4
+        },
+        {
+          "min_qty": 100000.0,
+          "unit_price": 2.28
+        },
+        {
+          "min_qty": 250000.0,
+          "unit_price": 2.12
+        },
+        {
+          "min_qty": 500000.0,
+          "unit_price": 2.02
+        }
+      ],
+      "freight_per_uom": 0.12,
+      "moq": 50000.0,
+      "lead_time_days": 20,
+      "annual_capacity": 900000.0,
+      "valid_until_days": 30,
+      "confidence": 0.9,
+      "source_doc": "SP-Q-2411-caps",
+      "notes": ""
+    },
+    {
+      "offer_id": "SP-Q-2411-Curio-bottles:Shakti Plastopack:PKG-PET-AMBER-200",
+      "vendor": "Shakti Plastopack",
+      "sku_id": "PKG-PET-AMBER-200",
+      "price_breaks": [
+        {
+          "min_qty": 50000.0,
+          "unit_price": 8.95
+        },
+        {
+          "min_qty": 100000.0,
+          "unit_price": 8.4
+        },
+        {
+          "min_qty": 250000.0,
+          "unit_price": 8.1
+        },
+        {
+          "min_qty": 500000.0,
+          "unit_price": 7.45
+        }
+      ],
+      "freight_per_uom": 0.35,
+      "moq": 50000.0,
+      "lead_time_days": 25,
+      "annual_capacity": 1440000.0,
+      "valid_until_days": 30,
+      "confidence": 0.9,
+      "source_doc": "SP-Q-2411-Curio-bottles",
+      "notes": ""
+    },
+    {
+      "offer_id": "VP-Q-2411-Aurea-bottles:Vardhman Polymers:PKG-PET-AMBER-200",
+      "vendor": "Vardhman Polymers",
+      "sku_id": "PKG-PET-AMBER-200",
+      "price_breaks": [
+        {
+          "min_qty": 50000.0,
+          "unit_price": 9.6
+        },
+        {
+          "min_qty": 100000.0,
+          "unit_price": 9.1
+        },
+        {
+          "min_qty": 250000.0,
+          "unit_price": 8.55
+        },
+        {
+          "min_qty": 500000.0,
+          "unit_price": 7.9
+        }
+      ],
+      "freight_per_uom": 0.22,
+      "moq": 50000.0,
+      "lead_time_days": 21,
+      "annual_capacity": 900000.0,
+      "valid_until_days": 45,
+      "confidence": 0.9,
+      "source_doc": "VP-Q-2411-Aurea-bottles",
+      "notes": "priced per 1000 pcs; converted to per piece"
+    },
+    {
+      "offer_id": "ZF-Q-2411-niacinamide:Zenith Fine Chem:ING-NIAC-99",
+      "vendor": "Zenith Fine Chem",
+      "sku_id": "ING-NIAC-99",
+      "price_breaks": [
+        {
+          "min_qty": 500.0,
+          "unit_price": 1095.0
+        },
+        {
+          "min_qty": 1000.0,
+          "unit_price": 1020.0
+        },
+        {
+          "min_qty": 2500.0,
+          "unit_price": 965.0
+        }
+      ],
+      "freight_per_uom": 22.0,
+      "moq": 500.0,
+      "lead_time_days": 35,
+      "annual_capacity": 9000.0,
+      "valid_until_days": 30,
+      "confidence": 0.9,
+      "source_doc": "ZF-Q-2411-niacinamide",
+      "notes": ""
+    },
+    {
+      "offer_id": "whatsapp_sanjeevani_ashwagandha:Sanjeevani Botanicals:ING-ASHW-KSM-5",
+      "vendor": "Sanjeevani Botanicals",
+      "sku_id": "ING-ASHW-KSM-5",
+      "price_breaks": [
+        {
+          "min_qty": 1000.0,
+          "unit_price": 2380.0
+        },
+        {
+          "min_qty": 3000.0,
+          "unit_price": 2260.0
+        },
+        {
+          "min_qty": 6000.0,
+          "unit_price": 2095.0
+        }
+      ],
+      "freight_per_uom": 26.0,
+      "moq": 1000.0,
+      "lead_time_days": 21,
+      "annual_capacity": 4800.0,
+      "valid_until_days": 45,
+      "confidence": 0.8,
+      "source_doc": "whatsapp_sanjeevani_ashwagandha",
+      "notes": "volumes stated in MT; converted to kg"
+    },
+    {
+      "offer_id": "whatsapp_vardhman_caps:Vardhman Polymers:PKG-CAP-DISC-24",
+      "vendor": "Vardhman Polymers",
+      "sku_id": "PKG-CAP-DISC-24",
+      "price_breaks": [
+        {
+          "min_qty": 50000.0,
+          "unit_price": 2.42
+        },
+        {
+          "min_qty": 100000.0,
+          "unit_price": 2.35
+        },
+        {
+          "min_qty": 300000.0,
+          "unit_price": 2.15
+        },
+        {
+          "min_qty": 600000.0,
+          "unit_price": 1.98
+        }
+      ],
+      "freight_per_uom": 0.08,
+      "moq": 50000.0,
+      "lead_time_days": 18,
+      "annual_capacity": 1200000.0,
+      "valid_until_days": 30,
+      "confidence": 0.8,
+      "source_doc": "whatsapp_vardhman_caps",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Think9's own challenge brief — their document, not mine to republish.
+260808_T9 Challenge_v1.pdf
+
+# out/ holds generated run artefacts. They are committed deliberately — the
+# review pack is evidence that the pipeline produces what the deck claims.

@@ -1,0 +1,9 @@
+anthropic>=0.40
+pydantic>=2.7
+pypdf>=4.0
+reportlab>=4.0
+rich>=13.0
+python-dotenv>=1.0
+
+# only needed to regenerate the deck
+python-pptx>=0.6.23

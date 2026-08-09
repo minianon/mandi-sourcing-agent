@@ -1,0 +1,10 @@
+# Text is normalised to LF in the repository and checked out native.
+* text=auto eol=lf
+
+# Binaries git must never rewrite. Without these, a Windows clone with
+# core.autocrlf=true rewrites bytes inside the vendor quote PDFs and the
+# deck, pypdf fails to parse them, and the pipeline breaks on a fresh clone.
+*.pdf  -text
+*.pptx -text
+*.png  -text
+*.xlsx -text

@@ -1,0 +1,17 @@
+brand,sku_id,annual_qty,incumbent_vendor,incumbent_unit_price
+Aurea,PKG-PET-AMBER-200,180000,Vardhman Polymers,9.1
+Curio,PKG-PET-AMBER-200,240000,Shakti Plastopack,8.4
+Flora,PKG-PET-AMBER-200,120000,Vardhman Polymers,9.6
+Ember,PKG-PET-AMBER-200,96000,Shakti Plastopack,8.95
+Aurea,PKG-CAP-DISC-24,180000,Vardhman Polymers,2.35
+Curio,PKG-CAP-DISC-24,240000,Shakti Plastopack,2.28
+Flora,PKG-CAP-DISC-24,120000,Vardhman Polymers,2.42
+Ember,PKG-CAP-DISC-24,96000,Vardhman Polymers,2.35
+Bramha,ING-ASHW-KSM-5,4200,Nutra Herbals India,2290.0
+Dhara,ING-ASHW-KSM-5,1800,Sanjeevani Botanicals,2380.0
+Gully,ING-ASHW-KSM-5,900,Nutra Herbals India,2450.0
+Halo,ING-NIAC-99,220,Zenith Fine Chem,1180.0
+Aurea,ING-NIAC-99,380,Zenith Fine Chem,1150.0
+Bramha,PKG-MONO-CTN-300,400000,Prakash Printers,4.1
+Dhara,PKG-MONO-CTN-300,250000,Prakash Printers,4.1
+Gully,PKG-MONO-CTN-300,150000,Prakash Printers,4.35
