@@ -223,3 +223,11 @@ Every vendor, brand, price and term in `data/raw/` is fabricated for this exerci
 documents are modelled on the *shape* of Indian D2C sourcing paperwork — lakh notation,
 GST-inclusive quoting, MT-versus-kg, WhatsApp as a primary channel — not copied from any
 real correspondence.
+
+## Design docs
+
+| Doc | What's inside |
+|---|---|
+| [High-Level Design](docs/hld.md) | Architecture, components, data flow, tech choices, deployment |
+| [Low-Level Design](docs/lld.md) | Modules, data models, APIs and functions, key sequences |
+
